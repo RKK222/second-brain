@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "created": "2026-03-02",
+  "memories": [
+    {
+      "id": "001",
+      "timestamp": "2026-03-02T17:21:00+08:00",
+      "type": "system",
+      "content": "第二大脑系统启动",
+      "tags": ["system", "setup"]
+    }
+  ]
+}
